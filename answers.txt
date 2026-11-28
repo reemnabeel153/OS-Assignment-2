@@ -1,5 +1,6 @@
 reem nabil 24102418
-
+Linker: Combines different object files and connects their functions to create one executable program.
+Loader: Loads the executable program and its required shared libraries into memory so it can run.
 Exercise 1 – process_creation.c
 In this program I used fork() to create a child process.
  After the fork, the program checks the return value to see if it's running in the parent or the child,
