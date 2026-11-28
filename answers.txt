@@ -1,0 +1,41 @@
+reem nabil 24102418
+
+Exercise 1 – process_creation.c
+In this program I used fork() to create a child process.
+ After the fork, the program checks the return value to see if it's running in the parent or the child,
+ and prints the PID using getpid().
+ If fork() fails, it prints an error message.
+
+Exercise 2 – Background Processes
+I ran sleep 300 & so the process runs in the background, then used jobs to see the list of background jobs.
+
+Exercise 3 – Stopping Processes
+I used ps aux | grep sleep to find the PID of the sleep process, then kill <PID> to stop it. I ran ps again to check that it was gone
+.
+Exercise 4 – Pausing and Resuming 
+I used kill -STOP <PID> to pause the process and kill -CONT <PID> to continue it, without ending it.
+
+
+
+Exercise 5 – Linker
+file1.c has the hello() function that prints a message.
+ file2.c has main(), which declares hello() and calls it.
+ I compiled both files together with GCC into one executable, which shows how the linker connects functions across different files.
+
+
+
+Exercise 6 – simple_program.c
+This program just prints a message with printf(). After compiling it, I ran ldd to see which shared libraries it uses.
+
+
+
+Makefile
+The Makefile holds the compile commands, 
+so I can build the programs with just make instead of typing each GCC command.
+ I also added a clean rule to delete the executables.
+
+
+
+
+
+
